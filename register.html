@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"  data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+
+<div class="container">
+    <div class="row">
+        <div class="md:col-6">
+            <img src="../t22.png" alt="Welcome image" class="w-75 m-auto d-block mt-12 rounded-5">
+        </div>
+        <div class="md:col-6 mt-12">
+            <h3>Welcome</h3>
+            <p class="fg-3">Go ahed and sign up,let everyone<br>know how awesome you are!</p>
+            <h4 id="result"></h4>
+            <form onsubmit= "return validationData();" method="POST" action="success.html">
+                <input id="user" type="text" placeholder="Enter your name" class="form-control mb-6" name="user">
+                <input id="email" type="email" placeholder="Enter your email" class="form-control mb-6" name="email">
+                <input id="password" type="password" placeholder="Enter your password" class="form-control mb-6" name="password">
+                <input id="confirm" type="password" placeholder="Confirm your password" class="form-control mb-6" name="confirm">
+
+                <button class="btn btn-outline theme-primary w-100">Create Account</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+
+
+
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+<script src="main.js"></script>
+</body>
+</html>

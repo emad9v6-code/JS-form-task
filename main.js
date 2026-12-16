@@ -30,8 +30,8 @@ else if (password.length < 8 || password.length > 20){
 else if (password != confirm){
     result.innerHTML = "Passwords do not match";
     return false;
-}
 else {
-    return true;
+    window.location.href = "success.html";
+    return false;
 }
 }
